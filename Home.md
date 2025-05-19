@@ -22,7 +22,8 @@ Welcome to the additional-results-for-momentum-and-traverse-momentum wiki!
 140_epoch_DNN:![epoch_140_P_DNN](https://github.com/user-attachments/assets/ac933d49-32a8-43e9-b43a-9f014cc7601e)
  
 Traverse momentum:
-50_epoch_CNN:![epoch_50_TP_CNN](https://github.com/user-attachments/assets/369ee206-dd0d-48f0-b8f2-d679a68609ef)
+50_epoch_CNN:![epoch_50_TP_CNN](https://github.com/user-attachments/assets/d48ab2ba-d402-407b-911e-26a11c9aa76d)
+
 50_epoch_DNN:![epoch_50_TP_DNN](https://github.com/user-attachments/assets/d00b3a4a-67a0-4bfd-9793-2c833e333806)
 60_epoch_CNN:![epoch_60_TP_CNN](https://github.com/user-attachments/assets/4a26d2c4-908d-48a1-a635-ba4eaa99aa6d)
 60_epoch_DNN:![epoch_60_TP_DNN](https://github.com/user-attachments/assets/084042f6-72fe-4e99-8149-f4e6d9c416e3)
