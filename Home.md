@@ -22,7 +22,7 @@ epoch_130_DNN:![epoch_130_P_DNN](https://github.com/user-attachments/assets/cc07
 epoch_140_CNN:![epoch_140_P_CNN](https://github.com/user-attachments/assets/47c600e8-99ba-4bc5-8edd-b69de9996753)
 epoch_140_DNN:![epoch_140_P_DNN](https://github.com/user-attachments/assets/4af7032b-a789-4008-9d64-4094ff23bcd4)
  
-Traverse momentum:
+Transverse momentum:
 epoch_50_CNN:![epoch_50_TP_CNN](https://github.com/user-attachments/assets/f9638061-64d1-4857-9017-8175ea7b0238)
 epoch_50_DNN:![epoch_50_TP_DNN](https://github.com/user-attachments/assets/66848b09-f8fc-4f01-b623-4c4261a869b7)
 epoch_60_CNN:![epoch_60_TP_CNN](https://github.com/user-attachments/assets/c64139bf-f479-4772-8507-4882d133bde0)
