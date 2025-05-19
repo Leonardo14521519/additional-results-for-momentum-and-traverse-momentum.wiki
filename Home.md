@@ -3,11 +3,11 @@ Welcome to the additional-results-for-momentum-and-traverse-momentum wiki!
 Momentum:
 50_epoch_CNN:![epoch_50_P_CNN](https://github.com/user-attachments/assets/5dbc33a2-522e-44c6-b1bb-c61e5a6b68eb)
 50_epoch_DNN:![epoch_50_P_DNN](https://github.com/user-attachments/assets/c0ce3dd6-46db-480f-a7de-886696b2ce1b)
+60_epoch_CNN:![epoch_60_P_CNN](https://github.com/user-attachments/assets/4d022c5a-6909-4200-8721-620fbfe3e8db)
+60_epoch_DNN:![epoch_60_P_DNN](https://github.com/user-attachments/assets/30487875-e174-4156-92e5-f41a023ee1c9)
 
 
 
-60_epoch_CNN:![epoch_60_P_CNN](https://github.com/user-attachments/assets/4a26d2c4-908d-48a1-a635-ba4eaa99aa6d)
-60_epoch_DNN:![epoch_60_P_DNN](https://github.com/user-attachments/assets/084042f6-72fe-4e99-8149-f4e6d9c416e3)
 70_epoch_CNN:![epoch_70_P_CNN](https://github.com/user-attachments/assets/e05bf5dc-11e6-485a-a2fb-ed53dd7b73fd)
 70_epoch_DNN:![epoch_70_P_CNN](https://github.com/user-attachments/assets/7087daa1-32ce-4c1d-a3cf-30912bb71c75)
 80_epoch_CNN:![epoch_80_P_CNN](https://github.com/user-attachments/assets/60dfbacd-2482-44da-9c3d-13eb30ee6785)
