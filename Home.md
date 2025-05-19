@@ -1,15 +1,15 @@
 Welcome to the additional-results-for-momentum-and-traverse-momentum wiki!
+Colons can be used to align columns.
 
-\begin{figure}[htbp]
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
-\centering
-\includegraphics[width=.2\textwidth]{epoch_120_CNN.png}\hfill
-\includegraphics[width=.2\textwidth]{epoch_120_acc_CNN.png}\hfill
-\includegraphics[width=.2\textwidth]{epoch_120_loss_CNN.png}\hfill
-\includegraphics[width=.2\textwidth]{epoch_120_matrix_CNN.png}
+The outer pipes (|) are optional, and you don't need to make the raw Markdown line up prettily. You can also use inline Markdown.
 
-\caption{epoch~120~CNN}
-\label{fig:figure3}
-
-\end{figure}
-
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
