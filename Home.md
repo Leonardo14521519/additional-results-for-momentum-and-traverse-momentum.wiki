@@ -1,6 +1,7 @@
 Welcome to the additional-results-for-momentum-and-traverse-momentum wiki!
 
 Momentum:
+
 epoch_50_CNN:![epoch_50_P_CNN](https://github.com/user-attachments/assets/5dbc33a2-522e-44c6-b1bb-c61e5a6b68eb)
 epoch_50_DNN:![epoch_50_P_DNN](https://github.com/user-attachments/assets/c0ce3dd6-46db-480f-a7de-886696b2ce1b)
 epoch_60_CNN:![epoch_60_P_CNN](https://github.com/user-attachments/assets/4d022c5a-6909-4200-8721-620fbfe3e8db)
